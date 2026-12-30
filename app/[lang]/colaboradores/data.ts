@@ -81,9 +81,34 @@ export const colaboradores: Colaborador[] = [
   },
   {
     slug: "admin-zaid-ibanez",
-    nombre: "Admin Zaid Ibañez",
-    rol: "trainee",
+    nombre: "Admin Zaid Ibáñez Martínez",
+    rol: "lead_dev",
     foto: fotoAdmin,
+    sitio: "https://azimstudio.vercel.app",
+    correo: "zaidibanez@ciencias.unam.mx",
+
+    bio: {
+      es: "Físico en formación por la UNAM y desarrollador de software científico. En la UIAP trabajo en Paleo-CNN, un proyecto de clasificación de restos fósiles a partir de mallas 3D, y en el catálogo web del dataset. Me interesan el aprendizaje profundo, la ciencia de datos y la visualización 3D aplicada al registro fósil.",
+      en: "Physics student at UNAM and scientific software developer. At UIAP I work on Paleo-CNN, a project for classifying fossil remains from 3D meshes, and on the dataset's web catalog. I am interested in deep learning, data science and 3D visualization applied to the fossil record.",
+    },
+    areas: {
+      es: [
+        "Aprendizaje profundo",
+        "Ciencia de datos",
+        "Software científico",
+        "Visualización 3D",
+      ],
+      en: [
+        "Deep learning",
+        "Data science",
+        "Scientific software",
+        "3D visualization",
+      ],
+    },
+    enlaces: [
+      { label: "GitHub", href: "https://github.com/azimstudio" },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/zaid-iba%C3%B1ez-00a29b20b/" },
+    ],
   },
 ];
 

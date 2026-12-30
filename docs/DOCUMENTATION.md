@@ -53,8 +53,9 @@ web/
 │   │   └── proyectos/
 │   │       ├── data/        One file per project + index.ts aggregating them
 │   │       │   ├── types.ts
-│   │       │   ├── proyecto-ejemplo.ts
-│   │       │   ├── proyecto-ejemplo-2.ts
+│   │       │   ├── morpho-net.ts
+│   │       │   ├── paleo-cnn.ts
+│   │       │   ├── paleo-mesh.ts
 │   │       │   └── index.ts
 │   │       └── [slug]/
 │   │           └── page.tsx  Project detail, statically generated per language
@@ -124,7 +125,7 @@ Inspired by the projects section of amarox.dev (featured panel + selectable stri
 | Angel Angeles Cortes | `angel-angeles-cortes` | Desarrollador principal / Lead developer | — |
 | Francisco Miranda Vázquez | `francisco-miranda-vazquez` | Desarrollador principal / Lead developer | web-page-two-phi.vercel.app |
 | Kevin Isaac | `kevin-isaac` | Desarrollador principal / Lead developer | — |
-| Admin Zaid Ibañez | `admin-zaid-ibanez` | Desarrollador en formación / Trainee developer (orange tag) | — |
+| Admin Zaid Ibáñez Martínez | `admin-zaid-ibanez` | Desarrollador principal / Lead developer | azimstudio.vercel.app |
 
 Behavior:
 - A large panel shows one person (portrait + counter `NN / 05`, name, role, visible “Ver perfil →” CTA) and advances every **4 s** (`INTERVALO` in `team.tsx`; amarox.dev uses 10 s). Each change fades and slides in.
@@ -253,10 +254,10 @@ To set it up again from scratch: Vercel → Add New → Project → import `Pale
 ## 12. Pending / open items
 
 - [ ] Get approval of the AI-edited portraits from each collaborator.
-- [ ] Confirm names: "Admin Zaid Ibañez" (is "Admin" part of the name?), and the full name of Kevin Isaac.
+- [ ] Confirm the full name of Kevin Isaac.
 - [x] Deploy to Vercel and point `uiap.amarox.dev` (done, see §11).
-- [ ] Add biographies, areas and personal links to the collaborator profiles (the optional fields are already supported in `data.ts`).
-- [ ] Replace the two sample projects in `app/[lang]/proyectos/data/` with the real ones.
+- [ ] Add biographies, areas and personal links to the remaining collaborator profiles (Zaid's is complete; the optional fields are already supported in `data.ts`).
+- [x] Replace the sample projects with the real ones (MorphoNet, Paleo-CNN, Paleo-Mesh).
 - [ ] Optional: add `/colaboradores` and `/proyectos` index pages.
 - [ ] Lockups as SVG with outlined text.
 - [ ] Pantone values for the palette (still "por definir" in the brand manual).

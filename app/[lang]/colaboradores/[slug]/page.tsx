@@ -11,6 +11,7 @@ type PageParams = { lang: string; slug: string };
 
 // Las fichas declaradas en data.ts se prerenderizan; cualquier otro slug da 404.
 export const ensureStatic = "navigation";
+export const instant = false;
 
 export function generateStaticParams() {
   return colaboradores.map((c) => ({ slug: c.slug }));
@@ -66,7 +67,7 @@ export default async function ColaboradorPage({ params }: { params: Promise<Page
               alt={`${t.professors.photo} ${p.nombre}`}
               width={480}
               height={480}
-              sizes="(max-width: 900px) 100vw, 440px"
+              sizes="(max-width: 900px) 100vw, 560px"
               preload
             />
 

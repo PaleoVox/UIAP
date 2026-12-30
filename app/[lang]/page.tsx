@@ -4,19 +4,13 @@ import { content, hasLocale } from "./content";
 import { colaboradores } from "./colaboradores/data";
 import { SiteFooter, SiteHeader, Simbolo } from "./site-chrome";
 import { Team } from "./team";
-import fotoDiaz from "@/public/equipo/jesus-alberto-diaz-cruz.jpg";
-import fotoBarrientos from "@/public/equipo/jair-barrientos.jpg";
+import { profesores } from "./profesores/data";
 
 const iconos = [
   <><path d="M4 20V4M4 20h16" /><rect x="7" y="12" width="3" height="5" /><rect x="12" y="8" width="3" height="9" /><rect x="17" y="5" width="3" height="12" /></>,
   <><rect x="3" y="3" width="8" height="8" /><rect x="13" y="13" width="8" height="8" /><path d="M13 7h4v4M11 17H7v-4" /></>,
   <><path d="M4 18 10 8l4 6 6-10" /><circle cx="4" cy="18" r="1.5" /><circle cx="10" cy="8" r="1.5" /><circle cx="14" cy="14" r="1.5" /><circle cx="20" cy="4" r="1.5" /></>,
   <><circle cx="5" cy="6" r="1.6" /><circle cx="5" cy="12" r="1.6" /><circle cx="5" cy="18" r="1.6" /><circle cx="12" cy="9" r="1.6" /><circle cx="12" cy="15" r="1.6" /><circle cx="19" cy="12" r="1.6" /><path d="M6.5 6.5 10.5 9M6.5 12l4-3M6.5 12l4 3M6.5 17.5l4-2.5M13.5 9.5 17.5 12M13.5 14.5l4-2.5" /></>,
-];
-
-const profesores = [
-  { nombre: "Dr. Jesús Alberto Díaz Cruz", foto: fotoDiaz, perfil: "https://www.geologia.unam.mx/comunidad-igl/jesus-alberto-diaz-cruz", correo: "vertebrata.j@geologia.unam.mx" },
-  { nombre: "Dr. Jair Israel Barrientos Lara", foto: fotoBarrientos, perfil: "https://www.geologia.unam.mx/comunidad-igl/jair-barrientos", correo: "jair@geologia.unam.mx" },
 ];
 
 // Fondo de cada versión del símbolo, como en el manual.

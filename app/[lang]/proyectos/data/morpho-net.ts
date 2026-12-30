@@ -1,6 +1,5 @@
 import type { Proyecto } from "./types";
 
-// Proyecto de ejemplo. Sustituye este archivo por el contenido real o elimínalo.
 export const morphoNet: Proyecto = {
   slug: "MorphoNet",
   nombre: "MorphoNet",

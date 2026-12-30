@@ -59,7 +59,7 @@ export function Team({ personas, label, photo, viewProfile }: { personas: Person
   return (
     <div className="team" onMouseEnter={() => setPausa(true)} onMouseLeave={() => setPausa(false)} onFocus={() => setPausa(true)} onBlur={() => setPausa(false)}>
       <Link href={p.href} className="team-feature" key={actual} aria-live="polite">
-        <Image src={p.foto} alt={`${photo} ${p.nombre}`} width={480} height={480} sizes="(max-width: 760px) 100vw, 440px" preload={pos === 0} />
+        <Image src={p.foto} alt={`${photo} ${p.nombre}`} width={480} height={480} sizes="(max-width: 760px) 100vw, 560px" preload={pos === 0} />
         <div className="body">
           <span className="eyebrow">{label} · {String(pos + 1).padStart(2, "0")} / {String(personas.length).padStart(2, "0")}</span>
           <h3>{p.nombre}</h3>
