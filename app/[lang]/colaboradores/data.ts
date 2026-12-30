@@ -39,9 +39,34 @@ export const colaboradores: Colaborador[] = [
   },
   {
     slug: "angel-angeles-cortes",
-    nombre: "Angel Angeles Cortes",
+    nombre: "Ángel Ángeles Cortés",
     rol: "lead_dev",
     foto: fotoAngel,
+
+    bio: {
+      es: "Soy egresado de la carrera de Física de la UNAM y Main Developer en la Unidad de Inteligencia Artificial en Paleontología (UIAP). También trabajo como ingeniero de Innovación en Universal Cargo, donde implemento soluciones y aplicaciones con inteligencia artificial. Antes automaticé procesos con modelos de lenguaje grande (LLMs) en HR Ratings, implementé modelos de aprendizaje profundo para clasificación, segmentación y detección de nanopartículas en el LIACEI del Instituto de Física de la UNAM, y desarrollé librerías en Python y R para el análisis biogeográfico de especies en la Colección Nacional de Peces. Soy desarrollador de XML2TPS, un convertidor de archivos XML a TPS, y de ConnectR, una librería para calcular índices biogeográficos. Me interesan la ciencia de datos, la visión por computadora y los LLMs.",
+      en: "I am a graduate of the Physics program at UNAM and Main Developer at the Artificial Intelligence Unit in Paleontology (UIAP). I also work as an Innovation Engineer at Universal Cargo, where I implement AI-powered solutions and applications. Previously, I automated processes with large language models (LLMs) at HR Ratings, implemented deep learning models for object classification, segmentation, and detection at LIACEI, part of UNAM's Institute of Physics, and developed Python and R libraries for the biogeographic analysis of species at the National Fish Collection. I am a developer of XML2TPS, an XML-to-TPS file converter, and ConnectR, a library for calculating biogeographic indices. I am interested in data science, computer vision, and LLMs.",
+    },
+    areas: {
+      es: [
+        "Visión por computadora",
+        "Aprendizaje profundo",
+        "Modelos de lenguaje grande (LLMs)",
+        "Ciencia de datos y modelado estadístico",
+        "Desarrollo de software científico",
+      ],
+      en: [
+        "Computer vision",
+        "Deep learning",
+        "Large language models (LLMs)",
+        "Data science and statistical modeling",
+        "Scientific software development",
+      ],
+    },
+    enlaces: [
+      { label: "GitHub", href: "https://github.com/4ngel19" },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/ángel-ángeles-16430a1b5" },
+    ],
   },
   {
     slug: "francisco-miranda-vazquez",
