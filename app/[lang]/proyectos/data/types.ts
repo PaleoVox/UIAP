@@ -18,6 +18,12 @@ export type Proyecto = {
   // Slugs de colaboradores, definidos en app/[lang]/colaboradores/data.ts.
   colaboradores: string[];
 
+  // Slugs de profesores, definidos en app/[lang]/profesores/data.ts.
+  profesores?: string[];
+
+  // Rol específico de un colaborador en este proyecto (sustituye al rol general).
+  rolesColaboradores?: Record<string, TextoBilingue>;
+
   enlaces?: EnlaceProyecto[];
   imagen?: StaticImageData;
 };

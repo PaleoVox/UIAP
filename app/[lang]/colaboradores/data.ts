@@ -107,9 +107,10 @@ export const colaboradores: Colaborador[] = [
   {
     slug: "admin-zaid-ibanez",
     nombre: "Admin Zaid Ibáñez Martínez",
-    rol: "trainee",
+    rol: "lead_dev",
     foto: fotoAdmin,
     sitio: "https://azimstudio.vercel.app",
+    correo: "zaidibanez@ciencias.unam.mx",
 
     bio: {
       es: "Físico en formación por la UNAM y desarrollador de software científico. En la UIAP trabajo en Paleo-CNN, un proyecto de clasificación de restos fósiles a partir de mallas 3D, y en el catálogo web del dataset. Me interesan el aprendizaje profundo, la ciencia de datos y la visualización 3D aplicada al registro fósil.",
