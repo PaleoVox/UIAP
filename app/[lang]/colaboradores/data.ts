@@ -103,6 +103,32 @@ export const colaboradores: Colaborador[] = [
     nombre: "Kevin Isaac",
     rol: "lead_dev",
     foto: fotoKevin,
+    bio: {
+      es: "Egresado de **Ciencias de la Computación** de la UNAM y Main Developer en la **Unidad de Inteligencia Artificial en Paleontología (UIAP)**.\n\n### Trayectoria\n\n- **Industria:** ingeniero de Inteligencia Artificial e Innovación en **Coffee Develop Solutions**, donde diseño e implemento soluciones de IA agéntica para industrias que suelen operar con procesos más analógicos.\n- **Docencia:** años como ayudante en la Facultad de Ciencias de la UNAM en materias como compiladores, estructuras de datos avanzadas y cómputo concurrente, entre otras.\n- **Software científico:** desarrollo de herramientas para paleontología, entre ellas [MultiMapR](/es/proyectos/multimapr), un paquete de R para mapear y visualizar caracteres en filogenias, y [HeatMark](/es/proyectos/heatmark), una red neuronal convolucional para la colocación automatizada de landmarks bidimensionales.\n\n### Intereses\n\nLa paleontología, en particular la aplicación de la **inteligencia artificial al análisis de datos fósiles**, además de la investigación en **visión por computadora** y **aprendizaje profundo**.",
+      en: "Graduate of **Computer Science** at UNAM and Main Developer at the **Artificial Intelligence in Paleontology Unit (UIAP)**.\n\n### Background\n\n- **Industry:** Artificial Intelligence and Innovation Engineer at **Coffee Develop Solutions**, where I design and implement agentic AI solutions for industries that have traditionally relied on more analog processes.\n- **Teaching:** years as a teaching assistant at the UNAM Faculty of Sciences, in subjects such as compilers, advanced data structures and concurrent computing, among others.\n- **Scientific software:** development of tools for paleontology, including [MultiMapR](/en/proyectos/multimapr), an R package for mapping and visualizing characters on phylogenies, and [HeatMark](/en/proyectos/heatmark), a convolutional neural network for the automated placement of 2D landmarks.\n\n### Interests\n\nPaleontology, particularly the application of **artificial intelligence to fossil data analysis**, as well as research in **computer vision** and **deep learning**.",
+    },
+    areas: {
+      es: [
+        "Paleontología computacional",
+        "Aprendizaje profundo",
+        "Modelos de lenguaje grande (LLMs)",
+        "Estructuras de datos avanzadas",
+        "Cómputo concurrente",
+        "Desarrollo de sistemas con IA agéntica",
+      ],
+      en: [
+        "Computational paleontology",
+        "Deep learning",
+        "Large language models (LLMs)",
+        "Advanced data structures",
+        "Concurrent computing",
+        "Development of systems with agentic AI",
+      ],
+    },
+    enlaces: [
+      { label: "GitHub", href: "https://github.com/IsaacAE" },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/kevin-isaac-alcantara-estrada/" },
+    ],
   },
   {
     slug: "admin-zaid-ibanez",
