@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { content, hasLocale } from "../../content";
+import { Markdown } from "../../markdown";
 import { proyectos } from "../../proyectos/data";
 import { SiteFooter, SiteHeader } from "../../site-chrome";
 import { colaboradores, getColaborador } from "../data";
@@ -95,7 +96,7 @@ export default async function ColaboradorPage({ params }: { params: Promise<Page
               {p.bio?.[lang] && (
                 <section className="profile-section">
                   <h2>{t.collaborators.bio}</h2>
-                  <p>{p.bio[lang]}</p>
+                  <Markdown texto={p.bio[lang]} />
                 </section>
               )}
 

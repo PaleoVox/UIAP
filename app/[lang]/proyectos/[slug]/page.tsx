@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { content, hasLocale } from "../../content";
 import { getColaborador, type Colaborador } from "../../colaboradores/data";
 import { getProfesor, profesores as todosProfesores, type Profesor } from "../../profesores/data";
+import { Markdown } from "../../markdown";
 import { SiteFooter, SiteHeader } from "../../site-chrome";
 import { getProyecto, proyectos } from "../data";
 
@@ -85,9 +86,7 @@ export default async function ProyectoPage({ params }: { params: Promise<PagePar
             )}
 
             <div className="project-description">
-              {p.descripcion[lang].split("\n\n").map((parrafo) => (
-                <p key={parrafo}>{parrafo}</p>
-              ))}
+              <Markdown texto={p.descripcion[lang]} />
             </div>
 
             {p.enlaces?.length ? (
